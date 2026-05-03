@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.env
+.git
+.agents
+.codex
+Dockerfile
+README.md
