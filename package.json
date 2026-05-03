@@ -1,0 +1,16 @@
+{
+  "name": "devops-docker-compose-api",
+  "version": "1.0.0",
+  "description": "Simple API for a Docker Compose challenge with PostgreSQL.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "5.2.1",
+    "pg": "8.20.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
